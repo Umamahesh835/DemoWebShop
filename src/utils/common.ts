@@ -9,6 +9,9 @@ export class common {
     ): Promise<Page> {
 
         const pages = context.pages();
+        if (index < 0 || index >= pages.length) {
+        throw new Error(`Invalid tab index: ${index}`);
+    }
 
         await pages[index].bringToFront();
 
