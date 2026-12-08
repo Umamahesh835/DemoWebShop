@@ -29,7 +29,7 @@ export class BillingAddress{
         
     }
 
-    async BillingAddress(firstname:string,lastname:string,country: string, city:string,address1:string,address2:string,postcalcode:string,phonenumber:string) {
+    async BillingAddress(firstname:string,lastname:string,country: string, city:string,address1:string,address2:string,postcalcode:string,phonenumber:string):Promise<void>{
 
         await this.Firstname.fill(firstname);
         await this.Lastname.fill(lastname);

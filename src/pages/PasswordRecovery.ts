@@ -15,14 +15,14 @@ export class PasswordRecovery{
 
     }
 
-    async enterEmailaddress(email:string){
+    async enterEmailaddress(email:string):Promise<void>{
         await this.yourEmailAddress.fill(email);
     }
 
-    async clickRecoverButton(){
+    async clickRecoverButton():Promise<void>{
         await this.RecoverButton.click();
     }
-    async getPasswordRecoverySuccessfulmsg(){
+    async getPasswordRecoverySuccessfulmsg():Promise<string|null>{
         return await this.PasswordRecoverSuccessfullmsg.textContent();
     }
 }

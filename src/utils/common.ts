@@ -18,7 +18,7 @@ export class common {
         return pages[index];
     }
 
-    static async acceptDialog(page: Page) {
+    static async acceptDialog(page: Page):Promise<void>{
 
         page.once('dialog', async dialog => {
 
@@ -28,10 +28,10 @@ export class common {
         });
     }
 
-    static async clickContinue(page:Page){
+    static async clickContinue(page:Page):Promise<void>{
         await page.getByRole('button',{name:'Continue'}).click();
     }
-    static async clickBack(page:Page){
+    static async clickBack(page:Page):Promise<void>{
         await page.getByRole('button',{name:'Back'}).click();
     }
 }

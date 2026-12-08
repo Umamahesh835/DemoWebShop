@@ -16,7 +16,7 @@ export class CellPhones{
         this.ShoppingCart = page.getByRole('link',{name:'Shopping cart', exact:true});
     }
 
-    async clickProductNames(name: string) {
+    async clickProductNames(name: string):Promise<void> {
     const count = await this.ProductNames.count();
     for (let i = 0; i < count; i++) {
 
@@ -30,17 +30,17 @@ export class CellPhones{
     }
 }
 
-    async clickAddToCart(){
+    async clickAddToCart():Promise<void>{
         await this.AddToCart.first().click();
     }
 
-    async getCarttext(){
+    async getCarttext():Promise<string>{
         const text = await this.Carttext.innerText();
         console.log("the cart text is :", text);
         return text;
     }
 
-    async clickShoppingcart(){
+    async clickShoppingcart():Promise<void>{
         await this.ShoppingCart.click();
     }
 }

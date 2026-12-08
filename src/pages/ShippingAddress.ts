@@ -13,7 +13,7 @@ export class ShippingAddress{
         
     }
 
-async selectAddress(index:string){
+async selectAddress(index:string):Promise<void>{
     await this.Addressdropdown.click();
     await this.Addressdropdown.selectOption(index);
 

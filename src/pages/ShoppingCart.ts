@@ -14,15 +14,15 @@ export class ShoppingCart{
         this.Checkout = page.getByRole('button',{name:'checkout'});
     }
 
-    async clickCheckbox(){
+    async clickCheckbox():Promise<void>{
         await this.checkbox.check();
     }
 
-    async clickTermsOfService(){
+    async clickTermsOfService():Promise<void>{
         await this.termsOfService.check();
     }
 
-    async clickCheckOut(){
+    async clickCheckOut():Promise<void>{
         await this.Checkout.click();
     }
 }

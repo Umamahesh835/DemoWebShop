@@ -13,11 +13,11 @@ export class Electronics{
 
     }
 
-    async clickCameraPhoto(){
+    async clickCameraPhoto():Promise<void>{
         await this.Camera_Photo.click();
     }
 
-    async clickCellPhones(){
+    async clickCellPhones():Promise<void>{
         await this.Cell_phones.click();
     }
 }
