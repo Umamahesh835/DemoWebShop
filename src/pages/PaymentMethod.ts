@@ -16,16 +16,16 @@ export class PaymentMethod{
 
     }
 
-    async clickCashOnDelivery(){
+    async clickCashOnDelivery():Promise<void>{
         await this.CashOnDevlivery.click();
     }
-    async clickCheckOrMoneyOrder(){
+    async clickCheckOrMoneyOrder():Promise<void>{
         await this.CheckorMoneyOrder.click();
     }
-    async clickcreditCard(){
+    async clickcreditCard():Promise<void>{
         await this.CreditCard.click();
     }
-    async clickPurchaseOrder(){
+    async clickPurchaseOrder():Promise<void>{
         await this.PurchaseOrder.click();
     }
 }

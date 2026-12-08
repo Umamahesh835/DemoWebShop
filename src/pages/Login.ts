@@ -24,31 +24,31 @@ export class Login{
 
     }
 
-    async Loginuser(email:string,password:string){
+    async Loginuser(email:string,password:string):Promise<void>{
         await this.Email.fill(email);
         await this.Password.fill(password);
         
     }
 
-    async getInvalidEmailmsg(){
+    async getInvalidEmailmsg():Promise<string|null>{
         return await this.InvalidEmailMsg.textContent();
     }
 
-    async getUnsuccessfulloginmsg(){
+    async getUnsuccessfulloginmsg():Promise<string|null>{
         return await this.unsuccessfulloginmsg.textContent();
     }
-    async clickRememberMe(){
+    async clickRememberMe():Promise<void>{
         await this.RememberMe.click();
     }
-    async clickLogIn(){
+    async clickLogIn():Promise<void>{
         await this.Submit.click();
     }
 
-    async clickLogOut(){
+    async clickLogOut():Promise<void>{
         await this.Logout.click();
     }
 
-    async clickForgotPassword(){
+    async clickForgotPassword():Promise<void>{
         await this.ForgotPassword.click();
     }
 }

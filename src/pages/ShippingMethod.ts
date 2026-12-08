@@ -14,13 +14,13 @@ export class ShippingMethod{
 
     }
 
-    async clickGround(){
+    async clickGround():Promise<void>{
         await this.Ground.click();
     }
-    async clickNextDayAir(){
+    async clickNextDayAir():Promise<void>{
         await this.NextDayAir.click();
     }
-    async clickSecondDayAir(){
+    async clickSecondDayAir():Promise<void>{
         await this.secondDayAir.click();
     }
 }

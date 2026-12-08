@@ -15,16 +15,16 @@ export class Homepage {
     this.Wishlist = page.getByRole('link',{name: 'Wishlist'});
   }
 
-  async clickRegister(){
+  async clickRegister():Promise<void>{
     await this.Register.click();
   }
-  async clickLogin(){
+  async clickLogin():Promise<void>{
     await this.Login.click();
   }
-  async clickShoppingcart(){
+  async clickShoppingcart():Promise<void>{
     await this.Shoppingcart.click();
   }
-  async clickWishlist(){
+  async clickWishlist():Promise<void>{
     await this.Wishlist.click();
   }
   }

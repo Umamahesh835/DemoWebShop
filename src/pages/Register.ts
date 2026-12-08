@@ -24,7 +24,7 @@ export class Register{
 
     }
 
-    async RegisterUser(gender:string,firstname:string,lastname:string,email:string,password:string,confirmpassword:string){
+    async RegisterUser(gender:string,firstname:string,lastname:string,email:string,password:string,confirmpassword:string):Promise<void>{
         if(gender=="Male"){
            await this.Gender.nth(0).click();
         }

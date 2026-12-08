@@ -23,25 +23,25 @@ export class ContextMenu{
 
     }
 
-    async clickBooks(){
+    async clickBooks():Promise<void>{
         await this.Books.click();
     }
-    async clickComputers(){
+    async clickComputers():Promise<void>{
         await this.Computers.click();
     }
-    async clickElectronics(){
+    async clickElectronics():Promise<void>{
         await this.Electronics.first().click();
     }
-    async clickApparelAndShoes(){
+    async clickApparelAndShoes():Promise<void>{
         await this.ApparelAndShoes.click();
     }
-    async clickDigitaldownloads(){
+    async clickDigitaldownloads():Promise<void>{
         await this.DigitalDownloads.click();
     }
-    async clickJewelry(){
+    async clickJewelry():Promise<void>{
         await this.Jewelry.click();
     }
-    async clickGiftCards(){
+    async clickGiftCards():Promise<void>{
         await this.GiftCards.nth(1).click();
     }
 }

@@ -15,27 +15,27 @@ export class ConfirmOrder{
         this.Confirm  = page.getByRole('button',{name:'Confirm'});
     }
 
-   async getPrice(){
+   async getPrice():Promise<string|null>{
    let pprice = await this.Price.textContent();
    console.log("the product price :",pprice);
    return pprice;
     
    }
 
-   async getQuantity(){
+   async getQuantity():Promise<string|null>{
    let quantity = await this.Quantity.textContent();
    console.log("The product quantity :",quantity);
    return quantity;
     
    }
 
-   async getTotal(){
+   async getTotal():Promise<string|null>{
     let total = await this.Total.textContent();
     console.log("the total of product price :",total);
     return total;
    }
 
-   async clickConfirm(){
+   async clickConfirm():Promise<void>{
     await this.Confirm.click();
    }
 }

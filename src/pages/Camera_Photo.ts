@@ -17,7 +17,7 @@ export class Camera_Photo{
 
     }
     
-    async getProductNames(name: string) {
+    async getProductNames(name: string):Promise<void>{
     
     const count = await this.ProductNames.count();
 

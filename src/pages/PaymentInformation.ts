@@ -42,7 +42,7 @@ export class paymentInformation{
         return chText;
         
     }
-    async getCreditCardDetails(option:string,name:string,cnumber:string,month:string,year:string,ccode:string){
+    async getCreditCardDetails(option:string,name:string,cnumber:string,month:string,year:string,ccode:string):Promise<void>{
         await this.CreditCardType.click();
         await this.CreditCardType.selectOption(option);
         await this.CardHolderName.fill(name)
@@ -53,11 +53,11 @@ export class paymentInformation{
         await this.CardCode.fill(ccode);
     }
 
-    async enterPONumber(ponumber:string){
+    async enterPONumber(ponumber:string):Promise<void>{
         await this.PONumber.fill(ponumber);
     }
 
-    async clickOrderdetails(){
+    async clickOrderdetails():Promise<void>{
         await this.OrderDetails.click();
     }
 }
